@@ -27,3 +27,5 @@ Aerosquirrel은 이러한 문제를 해결하기 위해 인프라 환경을 도�
 README.md 문서 목록입니다.
 
 [README.md(전체 프로젝트)](https://github.com/oidc-soma/aerosquirrel/blob/main/README.md)
+
+[README.md(클라이언트 프론트엔드 소프트웨어)](https://github.com/oidc-soma/aerosquirrel/blob/main/client/README.md)

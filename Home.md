@@ -12,4 +12,5 @@ Aerosquirrel은 이러한 문제를 해결하기 위해 인프라 환경을 도�
 # 목차
 
 [개발 배경 및 목표](https://github.com/oidc-soma/aerosquirrel/wiki/%EA%B0%9C%EB%B0%9C-%EB%B0%B0%EA%B2%BD-%EB%B0%8F-%EB%AA%A9%ED%91%9C)
+
 [API 가이드](https://github.com/oidc-soma/aerosquirrel/wiki/API-%EA%B0%80%EC%9D%B4%EB%93%9C)

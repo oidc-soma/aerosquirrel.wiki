@@ -8,6 +8,7 @@ Aerosquirrel은 리소스를 인벤토리에 추가하여 리소스 메트릭(Me
 
 Aerosquirrel은 이러한 문제를 해결하기 위해 인프라 환경을 도식화하고 한 눈에 인프라 구성요소를 볼 수 있도록 개발하였습니다.
 
+<img width="1260" alt="Introduction Image" src="https://github.com/oidc-soma/aerosquirrel/assets/62194473/5b3cd108-6836-4064-b114-8ed732cbf22c">
 
 # 목차
 

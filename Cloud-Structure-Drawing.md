@@ -11,3 +11,12 @@ By clicking the add button and following a few processes, you can make a cloud m
 
 How to add the cloud instance
 
+1. Select the Drawer Panel(By clicking the Drawer Panel Button at Navigation Bar)
+
+<img width="49" alt="Drawer Panel ICON" src="https://github.com/oidc-soma/aerosquirrel/assets/62194473/bddd6b65-0b93-4072-a5fc-a66ae947955e">
+
+2. Click the 'Add and Draw New Instance' button
+<img width="260" alt="Add the Instance Button Image" src="https://github.com/oidc-soma/aerosquirrel/assets/62194473/ca5dd4de-e5f6-4d65-8cbf-5150b0064afe">
+
+3. Select the instance to draw and click 'OK' button
+<img width="740" alt="Instance Selection Screen Image" src="https://github.com/oidc-soma/aerosquirrel/assets/62194473/54aaab36-722e-4b88-a2b1-2cef0229c705">

@@ -20,3 +20,7 @@ How to add the cloud instance
 
 3. Select the instance to draw and click 'OK' button
 <img width="740" alt="Instance Selection Screen Image" src="https://github.com/oidc-soma/aerosquirrel/assets/62194473/54aaab36-722e-4b88-a2b1-2cef0229c705">
+
+4. Arrange your Cloud Instance and Draw!
+
+<img width="1327" alt="스크린샷 2023-08-08 20 39 18" src="https://github.com/oidc-soma/aerosquirrel/assets/62194473/92bbaad7-c06e-4a2b-a40d-7674d5c0b009">

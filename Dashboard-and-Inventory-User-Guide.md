@@ -22,3 +22,6 @@ Mostly Cost Breakdown: The most influential instances can be shown on the screen
 
 Cost Explorer: You can show the cost of the cloud instances by each month, each provider.
 
+<img width="1423" alt="Picture of Dashboard" src="https://github.com/oidc-soma/aerosquirrel/assets/62194473/8df5d2f1-f769-4478-bf2f-bceb8eae5bf0">
+
+## Inventory
